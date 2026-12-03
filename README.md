@@ -1,8 +1,8 @@
-# Elmo Hikes
+# Time Management
 
 
 ## Overview
-Elmo Hikes is a client-side JavaScript web application that helps users discover and explore hiking trails. The app displays a curated list of hike trails, each with details such as name, location, difficulty, and an image. Users can browse the list and mark their favorite trails for easy access later.
+This time management application allows users to add, edit, and remove tasks at their leisure. Take control of your life by taking control of your time.
 
 Developed for the COMP 1800 course, this project applies User-Centred Design practices and agile project management, and demonstrates integration with Firebase backend services for storing user favorites.
 
@@ -11,9 +11,9 @@ Developed for the COMP 1800 course, this project applies User-Centred Design pra
 
 ## Features
 
-- Browse a list of curated hiking trails with images and details
-- Mark and unmark trails as favorites
-- View a personalized list of favorite hikes
+- Keep track of your tasks using our Tasks and Calendar sections
+- Add, edit, and mark tasks as completed at your own pace
+- View your tasks in the calendar
 - Responsive design for desktop and mobile
 
 ---
@@ -40,9 +40,9 @@ To run the application locally:
 
 Once the application is running:
 
-1.  Browse the list of hiking trails displayed on the main page.
-2.  Click the heart icon (or similar) to mark a trail as a favorite.
-3.  View your favorite hikes in the favorites section.
+1.  Log in or sign up to use the tasks and calendar features.
+2.  Add, edit, and mark tasks as completed in the Tasks menu.
+3.  View your tasks in the calendar section
 
 ---
 
@@ -50,16 +50,41 @@ Once the application is running:
 ## Project Structure
 
 ```
-elmo-hikes/
-├── src/
-│   ├── main.js
-├── styles/
-│   └── style.css
-├── public/
-├── images/
-├── index.html
-├── package.json
-├── README.md
+1800_202630_DTC04/
+  .firebase/
+  dist/
+  images/
+  node_modules/
+  src/
+    components/
+    addTask.js
+    authentication.js
+    calendar.js
+    eachCalendar.js
+    eachTask.js
+    firebaseConfig.js
+    loginSignup.js
+    main.js
+    tasks.js
+  styles/
+  .env
+  .firebaserc
+  .gitignore
+  addTask.html
+  calendar.html
+  eachCalendar.html
+  eachTask.html
+  firebase.json
+  index.html
+  login.html
+  main.html
+  package-lock.json
+  package.json
+  README.md
+  signup.html
+  tailwind.js
+  tasks.html
+  vite.config.js
 ```
 
 ---
@@ -75,24 +100,9 @@ elmo-hikes/
 
 ## Acknowledgments
 
-- Trail data and images are for demonstration purposes only.
 - Code snippets were adapted from resources such as [Stack Overflow](https://stackoverflow.com/) and [MDN Web Docs](https://developer.mozilla.org/).
 - Icons sourced from [FontAwesome](https://fontawesome.com/) and images from [Unsplash](https://unsplash.com/).
 
----
-
-
-## Limitations and Future Work
-### Limitations
-
-- Limited trail details (e.g., no live trail conditions).
-- Accessibility features can be further improved.
-
-### Future Work
-
-- Implement map view and trailhead directions.
-- Add filtering and sorting options (e.g., by difficulty, distance).
-- Create a dark mode for better usability in low-light conditions.
 
 ---
 
